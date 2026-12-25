@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://adrianzas.github.io/apex-swimming-academy/sitemap.xml
+Sitemap: https://apexswimmingacademy.github.io/sitemap.xml
